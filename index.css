@@ -197,7 +197,7 @@ a {
   isolation: isolate;
   color: #fff;
   padding: calc(var(--header-height) + 3rem) 0 4rem;
-  background: url("images/picture6.jpg") center / cover no-repeat;
+  background: url("images/Picture6.jpg") center / cover no-repeat;
 }
 
 .hero::before {
